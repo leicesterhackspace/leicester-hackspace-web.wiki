@@ -1,6 +1,6 @@
 # Dependencies
 This project has a couple of dependencies that must be setup before it can be used:
-* [Git (duh)](https://git-scm.com/)
+* [Git](https://git-scm.com/)
 * [Hugo](https://gohugo.io/installation/)
 * [datsass](https://sass-lang.com/install/)
 
